@@ -1,5 +1,5 @@
 {% set name = "python-gitlab" %}
-{% set version = "9.0.1" %}
+{% set version = "9.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: e494d3b727cf6ca4a398e65b7122b867c769bbd2d0a2ae5dcbe3331511c58c82
+  sha256: 1042639bd1422bff8231472bfb708166ce4f7252bf7c78efe1e5f6033267bffa
 
 build:
   noarch: python
